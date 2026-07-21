@@ -10,12 +10,13 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    height:100vh;
+    min-height:100vh;
+    padding:20px;
 }
 
 .container{
-    width:380px;
-    background:white;
+    width:450px;
+    background:#fff;
     padding:30px;
     border-radius:10px;
     box-shadow:0 5px 15px rgba(0,0,0,0.2);
@@ -37,7 +38,8 @@ label{
     font-weight:bold;
 }
 
-input{
+input,
+select{
     width:100%;
     padding:10px;
     border:1px solid #bbb;
@@ -45,17 +47,33 @@ input{
     font-size:15px;
 }
 
-input:focus{
+input:focus,
+select:focus{
     border-color:#007bff;
     outline:none;
+}
+
+.gender-box{
+    display:flex;
+    gap:20px;
+    margin-top:5px;
+}
+
+.gender-box label{
+    font-weight:normal;
+}
+
+.gender-box input{
+    width:auto;
+    margin-right:5px;
 }
 
 button{
     width:100%;
     padding:12px;
-    border:none;
     background:#007bff;
     color:white;
+    border:none;
     border-radius:5px;
     font-size:16px;
     cursor:pointer;
@@ -75,7 +93,20 @@ button:hover{
 
 #success{
     color:green;
-    font-weight:bold;
     text-align:center;
+    font-weight:bold;
     margin-top:15px;
-} 
+}
+
+@media(max-width:500px){
+
+.container{
+    width:100%;
+}
+
+.gender-box{
+    flex-direction:column;
+    gap:8px;
+}
+
+}

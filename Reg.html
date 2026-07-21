@@ -4,45 +4,105 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Student Registration Form</title>
-
     <link rel="stylesheet" href="Reg.css">
 </head>
 <body>
 
 <div class="container">
 
-    <h2>Student Registration</h2>
+    <h2>Student Registration Form</h2>
 
     <form id="registerForm">
 
+        <!-- Full Name -->
         <div class="input-box">
-            <label>Student Name</label>
+            <label>Full Name</label>
             <input type="text" id="name">
             <small class="error" id="nameError"></small>
         </div>
 
+        <!-- Roll Number -->
         <div class="input-box">
-            <label>Email</label>
+            <label>Roll Number</label>
+            <input type="text" id="roll">
+            <small class="error" id="rollError"></small>
+        </div>
+
+        <!-- Email -->
+        <div class="input-box">
+            <label>Email ID</label>
             <input type="text" id="email">
             <small class="error" id="emailError"></small>
         </div>
 
+        <!-- Mobile -->
         <div class="input-box">
             <label>Mobile Number</label>
             <input type="text" id="mobile">
             <small class="error" id="mobileError"></small>
         </div>
 
+        <!-- Password -->
         <div class="input-box">
             <label>Password</label>
             <input type="password" id="password">
             <small class="error" id="passwordError"></small>
         </div>
 
+        <!-- Confirm Password -->
         <div class="input-box">
             <label>Confirm Password</label>
             <input type="password" id="confirmPassword">
             <small class="error" id="confirmError"></small>
+        </div>
+
+        <!-- Gender -->
+        <div class="input-box">
+            <label>Gender</label>
+
+            <div class="gender-box">
+                <label>
+                    <input type="radio" name="gender" value="Male">
+                    Male
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Female">
+                    Female
+                </label>
+
+                <label>
+                    <input type="radio" name="gender" value="Other">
+                    Other
+                </label>
+            </div>
+
+            <small class="error" id="genderError"></small>
+        </div>
+
+        <!-- Department -->
+        <div class="input-box">
+            <label>Department</label>
+
+            <select id="department">
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>IT</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>MECH</option>
+            </select>
+
+            <small class="error" id="departmentError"></small>
+        </div>
+
+        <!-- Date of Birth -->
+        <div class="input-box">
+            <label>Date of Birth</label>
+
+            <input type="date" id="dob">
+
+            <small class="error" id="dobError"></small>
         </div>
 
         <button type="submit">Register</button>
